@@ -7,8 +7,9 @@ A final-year student working at the intersection of machine learning and medical
 
 WHAT I AM WORKING ON?
 
-BI-RADS Ultrasound Classification System — a deep learning system for breast ultrasound classification, developed as my final-year project. Selected for presentation at the ARN conference.
-MIRA (Multi-system Investigative Reasoning Architecture) — a from-scratch reasoning architecture for ultrasound lesion classification, designed to generalize across BI-RADS, TI-RADS, LI-RADS, OI-RADS, and PI-RADS rather than being trained on a single system.
+Developed a bi-rads scoring system for breast ultrasound images using a deep learning algorithm- this was developed as my final-year project and was Selected for presentation at the ARN conference.
+
+MIRA (Multi-system Investigative Reasoning Architecture) a from scratch reasoning architecture for ultrasound lesion classification,designed to generalize across BI-RADS, TI-RADS, LI-RADS, OI-RADS, and PI-RADS rather than being trained on a single system.
 
 
 WHAT I CARE ABOUT?
