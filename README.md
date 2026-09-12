@@ -2,14 +2,14 @@
 
 Hi, I'm Ezenwaka Chekwube Emmanuel
 
-A final-year student working at the intersection of machine learning and medical imaging. I'm interested in building models that don't just fit patterns in data, but reason about the underlying physics and clinical logic of what they're classifying.
+A final year radiography student working at the intersection of machine learning and medical imaging. I'm interested in building models that don't just fit patterns in data, but reason about the underlying physics, mathematics and clinical logic of what they're classifying or tasks being performed.
 
 
 WHAT I AM WORKING ON?
 
-Developed a bi-rads scoring system for breast ultrasound images using a deep learning algorithm- this was developed as my final-year project and was Selected for presentation at the ARN conference.
+Developed a bi-rads scoring system for breast ultrasound images using a deep learning algorithm;this was developed as my final-year project and was Selected for presentation at the ARN conference.
 
-MIRA (Multi-system Investigative Reasoning Architecture) a from scratch reasoning architecture for ultrasound lesion classification,designed to generalize across BI-RADS, TI-RADS, LI-RADS, OI-RADS, and PI-RADS rather than being trained on a single system.
+MIRA (Multi-system Investigative Reasoning Architecture) a from scratch reasoning architecture for lesion classification, designed to generalize across BI-RADS, TI-RADS, LI-RADS, OI-RADS, and PI-RADS rather than being trained on a single system.
 
 
 WHAT I CARE ABOUT?
